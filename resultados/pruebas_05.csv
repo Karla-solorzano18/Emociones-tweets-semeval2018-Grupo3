@@ -1,0 +1,7 @@
+comparación (A vs B),diferencia media (A - B),folds en que gana A,p t pareada,p Wilcoxon
+CNN vs BiLSTM (umbral de validación),0.013,9 de 10,0.011,0.0273
+CNN vs BiLSTM (umbral de entrenamiento),0.0087,8 de 10,0.1417,0.1934
+CNN: validación vs entrenamiento,0.0072,7 de 10,0.0417,0.0645
+CNN: validación vs fijo,0.0267,10 de 10,0.0001,0.002
+BiLSTM: validación vs entrenamiento,0.0028,6 de 10,0.3697,0.3223
+BiLSTM: validación vs fijo,0.0055,7 de 10,0.0638,0.084

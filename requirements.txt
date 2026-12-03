@@ -1,0 +1,25 @@
+# Versiones usadas en Google Colab (GPU Tesla T4), diciembre de 2026
+# Proyecto 1P · Grupo 3 · Paralelo 6-2
+
+# Modelos neuronales
+tensorflow==2.21.0
+keras==3.13.2
+torch==2.14.1
+transformers==5.23.0
+accelerate==1.16.0
+datasets==4.8.5
+
+# Procesamiento de texto (notebooks 01 y 03)
+stanza==1.15.1
+
+# Modelos clásicos, optimización y estadística
+scikit-learn==1.6.1
+scipy==1.16.3
+numpy==2.4.6
+pandas==2.2.3
+pyarrow==23.0.1
+
+# Gráficos y utilidades
+matplotlib==3.10.0
+seaborn==0.13.2
+tqdm==4.67.3

@@ -1,0 +1,9 @@
+,,microF1,microF1,macroF1,macroF1
+,,mean,std,mean,std
+modelo,regla,,,,
+BiLSTM,fijo,0.4792,0.0134,0.3778,0.0171
+BiLSTM,entrenamiento,0.4819,0.012,0.3957,0.014
+BiLSTM,validacion,0.4847,0.0096,0.3734,0.0131
+CNN,fijo,0.471,0.0135,0.3623,0.0217
+CNN,entrenamiento,0.4906,0.0106,0.3884,0.0166
+CNN,validacion,0.4977,0.0111,0.3713,0.0138
