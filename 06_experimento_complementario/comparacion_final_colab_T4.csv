@@ -1,0 +1,5 @@
+modelo,microF1_fijo,microF1_optimizado,macroF1_fijo,macroF1_optimizado,segundos_total
+CNN,0.5000,0.5071,0.3708,0.3900,367.9
+LSTM,0.5074,0.5086,0.4129,0.4177,266.4
+GRU,0.5068,0.5036,0.4055,0.4081,256.1
+BiLSTM,0.5189,0.5193,0.4206,0.4291,322.9
